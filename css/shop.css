@@ -1,0 +1,434 @@
+/** 分类及焦点图 **/
+.banner1 {
+	background-color: #f5f5f5;
+}
+
+.banner1 .wrapper1 {
+  background: url(../images/9.jpg) no-repeat center center;
+  background-size: cover;
+}
+.banner1 .wrapper3 {
+  background: url(../images/10.jpg) no-repeat center center;
+  background-size: cover;
+}
+.banner1 .wrapper4 {
+  background: url(../images/2.jpg) no-repeat center center;
+  background-size: cover;
+}
+.banner1 .banner1-left {
+	width: 200px;
+	background: #000;
+	opacity: 0.56;
+  padding-top: 70px;
+}
+.banner1 .banner1-left1 {
+	width: 200px;
+  height: 500px;
+  padding-top: 70px;
+}
+.banner1 .banner1-left li a {
+	display: block;
+	position: relative;
+	padding-left: 29px;
+	width: 200px;
+	height: 50px;
+	font-size: 14px;
+	line-height: 50px;
+	color: #fff;
+}
+
+.banner1 .banner1-left li a:hover {
+	background-color: #00be9a;
+}
+
+.banner1 .banner1-left li a span:first-child {
+	font-size: 16px;
+}
+
+.banner1 .banner1-left li a span:last-child {
+	position: absolute;
+	top: 3px;
+	right: 10px;
+	font-size: 13px;
+}
+
+.banner1 .banner1-right {
+	display: flex;
+	align-items: center;
+	position: absolute;
+	bottom: 17px;
+	right: 0;
+	height: 22px;
+}
+
+.banner1-right li {
+	margin-right: 16px;
+	width: 14px;
+	height: 14px;
+	background: rgb(194, 207, 189);
+	border-radius: 50%;
+}
+
+.banner1-right .banner1-selected {
+	margin-right: 12px;
+	width: 22px;
+	height: 22px;
+	background: #fff;
+	border: 4px solid rgb(194, 207, 189);
+}
+/** 公共面板 **/
+.xtx_panel .xtx_panel_header {
+  height: 115px;
+  padding: 40px 0;
+  width: 90%;
+  margin: 0 auto;
+}
+
+.xtx_panel .xtx_panel_header h3 {
+  height: 35px;
+  line-height: 35px;
+  margin-left: 6px;
+  font-size: 32px;
+  font-weight: 400;
+  color: #333;
+  float: left;
+}
+
+.xtx_panel .xtx_panel_header small {
+  margin-left: 22px;
+  font-size: 16px;
+  color: #999;
+}
+
+.xtx_panel .xtx_panel_header .more {
+  line-height: 1;
+  margin-top: 14px;
+  font-size: 16px;
+  color: #999;
+  float: right;
+}
+
+.xtx_panel .xtx_panel_header .more i {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  position: relative;
+  top: 1px;
+  background-position: 8px -107px;
+}
+.xtx_panel .xtx_panel_header .more:hover{
+  color: #ca1800;
+}
+.xtx_panel .xtx_panel_header .tabs-bar {
+  height: 35px;
+  padding-top: 13px;
+  font-size: 16px;
+  margin-right: 80px;
+  float: right;
+}
+
+.xtx_panel .xtx_panel_header .tabs-bar a {
+  padding: 2px 8px;
+  margin-left: 5px;
+  border-radius: 2px;
+}
+
+.xtx_panel .xtx_panel_header .tabs-bar a:hover,
+.xtx_panel .xtx_panel_header .tabs-bar a.active {
+  background-color: #5eb69c;
+  color: #fff;
+}
+
+.xtx_panel .xtx_panel_goods_1 {
+  text-align: justify;
+  font-size: 0;
+  width: 85%;
+  margin: 0 auto;
+}
+
+.xtx_panel .xtx_panel_goods_1:after {
+  content: '';
+  display: inline-block;
+  width: 306px;
+  height: 0;
+}
+
+.xtx_panel .xtx_panel_goods_1 a {
+  display: inline-block;
+  width: 306px;
+  height: 406px;
+  text-align: center;
+}
+
+.xtx_panel .xtx_panel_goods_1 img {
+  width: 306px;
+  height: 306px;
+}
+/** 新鲜好物 **/
+.xtx_goods_new .xtx_panel_goods_1 a {
+  background-color: #ffffff;
+  transition: .5s;
+  position: relative;
+  top: 0;
+  margin-left: 10px;
+}
+
+.xtx_goods_new .xtx_panel_goods_1 a:hover {
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  top: -3px;
+}
+
+.xtx_goods_new .xtx_panel_goods_1 .name {
+  display: inline-block;
+  width: 100%;
+  margin: 12px 0 10px;
+  font-size: 20px;
+}
+
+.xtx_goods_new .xtx_panel_goods_1 .price {
+  font-size: 23px;
+  color: #ca1800;
+}
+
+.xtx_goods_new .xtx_panel_goods_1 small {
+  font-size: 16px;
+}
+
+.pagination {
+  width: 80%;
+  margin: 0 auto;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.pagination a {
+  display: inline-block;
+  padding: 10px 15px;
+  margin: 0 5px;
+  background-color: #e2e2e2;
+  color: #333;
+  text-decoration: none;
+}
+
+.pagination a.active {
+  background-color: #00be9a;
+  color: white;
+}
+
+.pagination a:hover {
+  background-color: #00be9a;
+  color: white;
+}
+/** 主导航及Logo **/
+
+.wrapper2 {
+  width: 90%;
+  margin: 0  auto;
+	display: flex;
+	margin-top: 22px;
+}
+
+.header-search {
+	display: flex;
+	margin-top: 15px;
+	margin-left: 28px;
+	padding-bottom: 8px;
+	width: 180px;
+	border-bottom: 2px solid #f4f4f4;
+}
+
+.header-search span {
+	font-size: 16px;
+	color: #ccc;
+}
+
+.header-search input {
+	width: 150px;
+	margin-top: 2px;
+	padding-left: 8px;
+	font-size: 16px;
+  border: none;
+}
+
+.header-search input::placeholder {
+	color: #ccc;
+}
+.header-search input[type="text"] {
+  outline: none; /* 取消点击后的轮廓线 */
+  border: none;  /* 取消边框 */
+}
+
+.wrapper2 > a {
+	position: relative;
+	margin-left: 46px;
+  margin-top: 10px;
+}
+
+.wrapper2 > a .iconfont {
+	font-size: 28px;
+}
+
+.wrapper2 > a .num-position {
+	position: absolute;
+	top: 4px;
+	right: -7px;
+	width: 20px;
+	height: 16px;
+	font-size: 14px;
+	line-height: 16px;
+	text-align: center;
+	color: #fff;
+	border-radius: 8px;
+	background-color: #e26237;
+}
+
+/** 最新主题 **/
+
+.xtx_topic{
+  width: 85%;
+  margin: 0 auto;
+}
+.xtx_goods_topic li {
+  width: 30%;
+  margin-left: 30px;
+  height: 370px;
+  transition: .5s;
+  float: left;
+  list-style: none;
+}
+
+.xtx_goods_topic li:hover {
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  transform: translate(0, -3px);
+}
+
+
+
+.xtx_goods_topic li a {
+  display: block;
+  height: 287px;
+  position: relative;
+}
+.xtx_goods_topic img {
+  width: 100%;
+  height: 100%;
+}
+.xtx_goods_topic .meta {
+  width: 100%;
+  height: 100%;
+  color: #fff;
+  background-image: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent 50%);
+  position: absolute;
+  bottom: 0;
+}
+
+.xtx_goods_topic .meta .title {
+  height: 70px;
+  padding-left: 16px;
+  font-size: 22px;
+  position: absolute;
+  bottom: 0px;
+  color: #fff;
+}
+
+.xtx_goods_topic .meta .title small {
+  display: block;
+  font-size: 19px;
+  color: #999;
+}
+
+.xtx_goods_topic .meta .price {
+  position: absolute;
+  bottom: 25px;
+  right: 16px;
+  display: block;
+  line-height: 1;
+  padding: 4px 8px 4px 7px;
+  color: #9A2E1F;
+  font-size: 17px;
+  background-color: #fff;
+  border-radius: 2px;
+}
+
+.xtx_goods_topic .meta .price small {
+  font-size: 15px;
+}
+
+.xtx_goods_topic .social {
+  height: 70px;
+  line-height: 70px;
+  padding: 0 20px;
+  font-size: 16px;
+}
+
+.xtx_goods_topic .social i {
+  display: inline-block;
+  width: 15px;
+  height: 14px;
+  margin-right: 5px;
+  position: relative;
+  top: 2px;
+}
+
+.xtx_goods_topic .social .like, .xtx_goods_topic .social .liked, .xtx_goods_topic .social .view {
+  float: left;
+  margin-right: 25px;
+}
+
+.xtx_goods_topic .social .reply {
+  float: right;
+}
+
+.xtx_goods_topic .social .like i {
+  background-position: -120px -110px;
+}
+
+.xtx_goods_topic .social .liked i {
+  background-position: -240px -110px;
+}
+
+.xtx_goods_topic .social .view i {
+  background-position: -160px -110px;
+}
+
+.xtx_goods_topic .social .reply i {
+  width: 17px;
+  height: 16px;
+  top: 2px;
+  background-position: -200px -110px;
+}
+.social .iconfont {
+  font-size: 18px;
+}
+
+
+        /* 搜索框、选择框和分页按钮的样式 */
+        .filter-select,
+        .pagination-button {
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            margin-right: 10px;
+            font-size: 16px;
+        }
+
+        .pagination-button {
+            background-color: #007bff;
+            color: #fff;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        .pagination-button:hover {
+            background-color: #0056b3;
+        }
+
+        .search-container {
+            display: flex;
+            justify-content: center;
+        }
+
+        .filter-select {
+            width: 150px;
+            margin-left:30px;
+        }

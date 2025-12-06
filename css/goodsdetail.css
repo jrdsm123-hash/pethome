@@ -1,0 +1,319 @@
+
+
+  .iconfont {
+    font-family: "iconfont" !important;
+    font-size: 16px;
+    font-style: normal;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-bottom: 30px;
+    padding: 10px;
+  }
+  
+  .product-details {
+    background-color: #fff;
+    border-radius: 15px 15px 0 0; /* 依次表示左上角、右上角、右下角、左下角的圆角半径，0表示不显示圆角，10px表示圆角半径 */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+  }
+  
+  .product-images {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative; /* 添加position属性 */
+    caret-color: transparent;
+
+  }
+  .preview_img{
+    width: 400px;
+    height: 400px;
+    border-radius: 5px;
+    caret-color: transparent;
+  }
+  .main-image {
+    width: 400px;
+    height: 400px;
+    border-radius: 5px;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    cursor: move;
+  
+  }
+  
+  .thumbnails {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    position: relative; /* 添加position属性 */
+    user-select: none; /* 禁用用户选择文本 */
+  }
+  
+  .thumbnail {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+  
+  .thumbnail:hover {
+    border-color: red; /* 鼠标经过缩略图时显示红色边框 */
+  }
+  
+  .product-info {
+    flex: 1;
+    padding-left: 20px;
+    height: 400px;
+    margin-left: 60px;
+  }
+  
+  .product-info h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .product-info p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+  }
+  
+  .price {
+    color: #FF5A5F;
+    font-size: 20px;
+    font-weight: bold;
+  }
+  
+  .mask {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 150px;
+    border: 1px solid #ccc;
+    background: rgba(254, 222, 79, 0.7);
+    cursor: move;
+    pointer-events: none; /* 禁止遮罩层阻挡鼠标事件 */
+  }
+  
+  .big {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%; 
+    width: 400px;
+    height: 400px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    overflow: hidden;
+    z-index: 1;
+  }
+  
+  .big img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 800px; /* 放大后的宽度 */
+    height: 800px; /* 放大后的高度 */
+    caret-color: transparent;
+
+  }
+  
+  
+  .product-info {
+    border-radius: 5px;
+    padding: 10px;
+    background-color: #fff;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .product-info h1 {
+    font-size: 24px;
+    font-weight: bold;
+    padding-bottom:5px;
+  }
+  
+  .product-info p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  
+  .description{
+    padding-bottom:10px;
+  }
+  
+  .price {
+    color: #FF5A5F;
+    font-size: 40px;
+    font-weight: bold;
+  }
+  .price strong {
+      font-size: 30px; /* 设置加粗部分的字体大小 */
+      font-weight: bold; /* 设置加粗 */
+    }
+  
+  .delivery {
+    color: #000000;
+  }
+  .petinfo {
+    color: #000000;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  .delivery1 {
+    color: #000;
+    margin-left: 50px;
+    padding-bottom:10px;
+  }
+  
+  #add-to-cart-btn{
+      margin-top: 10px;
+      width: 150px;
+      height: 40px;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+  
+    #add-to-cart-btn {
+      font-size: 15px;
+      background-color: #ff4220;
+      color: #fff;
+    }
+  
+    #add-to-cart-btn:hover {
+      background-color: #db3d21;
+    }
+    #apply-adopt-btn{
+      margin-top: 10px;
+      width: 150px;
+      height: 40px;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+  
+    #apply-adopt-btn {
+      font-size: 15px;
+      background-color: #ff4220;
+      color: #fff;
+    }
+  
+    #apply-adopt-btn:hover {
+      background-color: #db3d21;
+    }
+    #add-to-index{
+      margin-top: 10px;
+      width: 150px;
+      height: 40px;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+  
+    #add-to-index {
+      font-size: 15px;
+      background-color: #0082d8;
+      color: #fff;
+    }
+  
+    #add-to-index:hover {
+      background-color: #0099ff;
+    }
+  .a-address{
+    color: rgb(255, 0, 0);
+    font-weight: bold;
+  }
+  .btn-numbox {
+    overflow: hidden;
+    padding:0;
+  }
+  
+  .btn-numbox li {
+    float: left;
+  }
+  .btn-numbox li::marker {
+    content: '';
+  }
+  
+  .btn-numbox li .number,.kucun {
+    display: inline-block;
+    margin-top: 16px;
+    color: #777;
+    vertical-align: sub;
+  }
+  .kucun{
+    margin-top: 17px;
+  }
+  .btn-numbox .count {
+    overflow: hidden;
+    margin: 15px 16px 0 0;
+  }
+  
+  .btn-numbox .count .num-jian,
+  .input-num,
+  .num-jia {
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    line-height: 28px;
+    text-align: center;
+    font-size: 18px;
+    color: #999;
+    cursor: pointer;
+    border: 1px solid #e6e6e6;
+  }
+  .btn-numbox .count .input-num {
+    width: 58px;
+    height: 28px;
+    color: #333;
+    border-left: 0;
+    border-right: 0;
+  }
+  
+  .message-box {
+    position: fixed;
+    top: 40%;
+    left: 45%;
+    background-color: #4caf50;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 5px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    z-index: 1000;
+    font-size: 16px;
+    font-weight: bold;
+    transition: opacity 0.5s ease-in-out;
+  }
+  /* 显示消息的样式 */
+  .message-box.show {
+    display: block;
+    opacity: 1;
+  }
+  
+  .message-box.error {
+    background-color: #f44336; /* 红色背景用于显示错误 */
+  }

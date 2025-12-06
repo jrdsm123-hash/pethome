@@ -1,0 +1,67 @@
+.total{
+    font-size: 18px;
+}
+.totalprice{
+    font-size: 18px;
+    font-weight: bold;
+    color: red;
+}
+.checkout {
+    text-align: right; /* 右对齐 */
+    margin-top: 20px;  /* 与内容之间留出空间 */
+}
+
+#checkout-btn {
+    background-color: #ff5722; /* 按钮背景色，橙色 */
+    color: #fff; /* 按钮文字颜色，白色 */
+    border: none; /* 去除边框 */
+    padding: 12px 24px; /* 内边距，调整按钮尺寸 */
+    font-size: 16px; /* 文字大小 */
+    border-radius: 5px; /* 圆角边框 */
+    cursor: pointer; /* 鼠标悬停时显示为手型 */
+    transition: background-color 0.3s ease, box-shadow 0.3s ease; /* 增加过渡效果 */
+}
+
+#checkout-btn:hover {
+    background-color: #e64a19; /* 鼠标悬停时背景色 */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* 鼠标悬停时阴影效果 */
+}
+
+#checkout-btn:active {
+    background-color: #d84315; /* 点击时背景色 */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* 点击时的阴影 */
+    transform: scale(0.98); /* 点击时缩小按钮 */
+}
+.no-products1 {
+    text-align: center; /* 使内部文本和图片居中对齐 */
+  }
+  
+  .no-products1 img {
+    max-width: 40%; /* 确保图片在不同屏幕尺寸下保持响应 */
+    height: auto; /* 自动调整高度以保持图片比例 */
+  }
+
+  .message-box {
+    position: fixed;
+    top: 40%;
+    left: 45%;
+    background-color: #4caf50;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 5px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    z-index: 1000;
+    font-size: 16px;
+    font-weight: bold;
+    transition: opacity 0.5s ease-in-out;
+  }
+  /* 显示消息的样式 */
+  .message-box.show {
+    display: block;
+    opacity: 1;
+  }
+  
+  .message-box.error {
+    background-color: #f44336; /* 红色背景用于显示错误 */
+  }

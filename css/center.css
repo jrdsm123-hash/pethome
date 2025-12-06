@@ -1,0 +1,366 @@
+.xtx_body {
+    width: 90%;
+    margin: 0 auto;
+    padding: 30px 0 85px;
+    background-color: #f6f6f6;
+    border-radius: 20px;
+}
+
+.xtx_body .wrapper {
+    display: flex;
+}
+
+/* 侧边栏 */
+.xtx_body .aside {
+    width: 227px;
+    margin-right: 18px;
+}
+.xtx_body .aside .touxiang{
+    text-align: center;
+}
+.xtx_body .aside .touxiang img{
+    margin: 15px;
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    margin-top: 20px;
+}
+
+.xtx_body .aside .name{
+    font-size: 15px;
+    font-weight:bold;
+    color: #373737;
+    text-align: center;
+}
+
+.xtx_body .aside .daohang{
+    margin-top: 33px;
+    margin-left: 43px;
+}
+
+
+.xtx_body .aside .daohang p{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.xtx_body .aside .daohang li a{
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #a3a3a3;
+}
+
+.xtx_body .aside .daohang li a:hover{
+    color: rgb(0, 155, 0);
+}
+
+
+/* 主体内容 */
+.xtx_body .main {
+    /* width: ; */
+    flex: 1;
+    min-height: 500px;
+    /* background-color: skyblue; */
+}
+
+/* 账户概览 */
+.overview {
+    display: flex;
+    height: 132px;
+    margin-bottom: 18px;
+    padding: 20px 0;
+    background-color: #fff;
+}
+
+.overview div {
+    /* a在一行显示 */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.overview div:first-child {
+    border-right: 1px solid #f4f4f4;
+}
+
+.overview div a img {
+    width: 25px;
+}
+
+.overview div span {
+    font-size: 25px;
+    color: #e05e30;
+}
+
+
+.overview div p {
+    font-size: 16px;
+}
+/* 把概览区域最后一个图变宽度为18px */
+/* overview的div 里边的最后一个a里面的img */
+.overview div a:last-child img {
+    width: 18px;
+}
+
+/* 公共样式 */
+.pannel {
+    padding: 28px 20px;
+    margin-bottom: 20px;
+    background-color: #fff;
+}
+
+.pannel .pannel_title {
+    display: flex;
+    justify-content: space-between;
+    height: 45px;
+    border-bottom: 1px solid #27e47c;
+}
+
+.pannel .pannel_title h4 {
+    font-size: 20px;
+    color: #333;
+    font-weight: bold;
+}
+
+.pannel .pannel_title a {
+    margin-top: 8px;
+    font-size: 16px;
+    color: #999;
+}
+
+/* 订单 */
+.orders li {
+    display: flex;
+
+    height: 137px;
+    margin-top: -1px;
+    margin-bottom: 20px;
+    border: 1px solid #f4f4f4;
+}
+.orders li:last-child {
+    margin-bottom: 0;
+}
+
+.orders li .goods {
+    display:  flex;
+    align-items: center;
+    padding: 17px 0 14px 12px;
+
+    flex: 1;
+    margin-right: 120px;
+}
+
+.orders .goods .pic img{
+    width: 107px;
+    height: 107px;
+}
+
+.orders .goods .txt {
+    flex: 1;
+    width: 0;
+    margin-left: 10px;
+    color: #000;
+    font-size: 16px;
+}
+.orders .goods .txt span {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    color: #000;
+}
+
+.orders li .status span{
+    font-size: 14px;
+    color: #333333;
+}
+.orders li .status a{
+    font-size: 14px;
+    color: #7a7a7a;
+}
+.orders li .status {
+    width: 120px;
+}
+
+.orders li .pay {
+    width: 200px;
+    border-left: 1px solid #e8e8e8;
+    border-right: 1px solid #e8e8e8;
+}
+.orders li .pay p{
+    color: #333;
+    line-height: 1;
+}
+.orders li .action {
+    width: 180px;
+}
+.actiona{
+    color: #7a7a7a;
+}
+.actiona:hover{
+    color: red;
+}
+.orders li .common {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+.orders li .action a:first-child {
+    width: 100px;
+    height: 30px;
+    margin-bottom: 10px;
+    background-color: #5eb69c;
+    text-align: center;
+    line-height: 30px;
+    font-size: 14px;
+    color: #fff;
+}
+.transaction-records img {
+    max-width: 50px;
+    max-height: 50px;
+}
+
+
+.no-products1 {
+    text-align: center; /* 使内部文本和图片居中对齐 */
+  }
+  
+  .no-products1 img {
+    max-width: 40%; /* 确保图片在不同屏幕尺寸下保持响应 */
+    height: auto; /* 自动调整高度以保持图片比例 */
+  }
+
+  .info-sec {
+    background:url(../images/2.jpg) no-repeat center center;
+    background-size: cover;
+    color: #fff;
+    position: relative;
+}
+/* .info-sec:before {
+    content: ' ';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(22, 122, 192, 0.8);
+    top: 0;
+    left: 0
+} */
+
+.message-box {
+    position: fixed;
+    top: 40%;
+    left: 45%;
+    background-color: #4caf50;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 5px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    z-index: 1000;
+    font-size: 16px;
+    font-weight: bold;
+    transition: opacity 0.5s ease-in-out;
+  }
+  /* 显示消息的样式 */
+  .message-box.show {
+    display: block;
+    opacity: 1;
+  }
+  
+  .message-box.error {
+    background-color: #f44336; /* 红色背景用于显示错误 */
+  }
+
+  /* 基本样式 */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* 模态框主体 */
+.modal-body {
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 上传区域按钮 */
+.upload-area {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.upload-area:hover {
+    background-color: #0056b3;
+}
+
+.upload-area-title {
+    font-size: 16px;
+}
+
+/* 隐藏的文件输入 */
+.upload-input {
+    display: none;
+}
+
+/* 模态框底部 */
+.modal-footer {
+    padding: 10px;
+    text-align: right;
+    background-color: #f9f9f9;
+    border-top: 1px solid #ddd;
+    border-radius: 0 0 8px 8px;
+}
+
+/* 按钮样式 */
+.btn-secondary,
+.btn-primary {
+    padding: 10px 20px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+.btn-primary {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #218838;
+}
+
+/* 禁用按钮样式 */
+#uploadButton:disabled {
+    background-color: #ced4da;
+    cursor: not-allowed;
+}
+
+.logo-preview-image{
+    width: 150px;
+    height: 150px;
+  }
